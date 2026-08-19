@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO AI Inserter - History Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1>📊 SEO AI Inserter</h1>
+        <span class="subtitle">History Dashboard</span>
+      </div>
+      <div class="header-right">
+        <button id="refreshBtn" class="header-btn">🔄 Refresh</button>
+        <button id="exportAllBtn" class="header-btn">📥 Export All</button>
+        <button id="clearAllBtn" class="header-btn danger">🗑️ Clear All</button>
+        <button id="backBtn" class="header-btn primary">← Back</button>
+      </div>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-label">Total Entries</span>
+        <span class="stat-value" id="totalEntries">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Unique Keywords</span>
+        <span class="stat-value" id="uniqueKeywords">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Avg. Score</span>
+        <span class="stat-value" id="avgScore">0%</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Last Analysis</span>
+        <span class="stat-value" id="lastAnalysis">Never</span>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <input type="text" id="searchInput" placeholder="🔍 Search by keyword or heading..." />
+      <select id="sortSelect">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="score">Highest Score</option>
+        <option value="keyword">By Keyword</option>
+      </select>
+      <button id="clearFiltersBtn" class="filter-btn">✖ Clear Filters</button>
+    </div>
+
+    <div id="historyContainer" class="history-container">
+      <div class="empty-state">
+        <span class="empty-icon">📭</span>
+        <h3>No History Yet</h3>
+        <p>Run your first analysis and click "Save to History" to start tracking your SEO work.</p>
+      </div>
+    </div>
+
+    <div class="dashboard-footer">
+      <span>v1.0.0 • Medical SEO Assistant by J.E.Jr.</span>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
